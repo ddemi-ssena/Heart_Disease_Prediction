@@ -20,10 +20,8 @@ Rather than focusing solely on high accuracy, this project prioritizes:
 
 ## 📊 Dataset Information
 
-- **Dataset Name:** Heart Disease Dataset
-- **Source:** UCI Machine Learning Repository  
-- **Original Link:** https://archive.ics.uci.edu/ml/datasets/heart+disease
-- **Collected by:** Cleveland Clinic Foundation
+- **Dataset Name:** Heart Disease
+- **Original Link:** https://www.kaggle.com/datasets/neurocipher/heartdisease
 
 This project uses the **Cleveland subset**, which is the most commonly used and cleaned version of the dataset.
 
